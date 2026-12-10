@@ -16,13 +16,13 @@ class UrlOpener:
             
     def complete_url(self, url):
         if url == None:
-            return "www.google.com"
+            return "google.com"
         if "https://www." in url:
             pass
         elif "www." in url:
             url = "https://" + url
         else:
-            url = "https://www." + url
+            url = "https://" + url
             
         if len(url.split('.')) == 2: url += '.com'
             
